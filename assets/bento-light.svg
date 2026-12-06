@@ -1,67 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" fill="none">
   <defs>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; }
-      .mono { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+      .display { font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <!-- Tile 1: Core Stack -->
-  <rect x="1" y="1" width="288" height="194" rx="14" fill="#ffffff" stroke="#e4e4e0" stroke-width="1.2"/>
-  <text x="22" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717a">CORE STACK</text>
-  <g transform="translate(22, 52)">
-    <rect x="0" y="0" width="96" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="48" y="18" text-anchor="middle" class="mono" font-size="12" fill="#18181b">JavaScript</text>
+  <!-- Card 01: Web Apps & Interactive UI -->
+  <g>
+    <rect x="1" y="1" width="288" height="212" rx="16" fill="#f4efe4" stroke="#d8d0c1" stroke-width="1.2"/>
+    <rect x="20" y="20" width="34" height="34" rx="9" fill="#f4dfd9" stroke="#dfa397" stroke-width="1"/>
+    <!-- Browser/UI Icon -->
+    <g transform="translate(28, 28)" stroke="#c83e2b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="1.5" y="2.5" width="15" height="13" rx="2.5"/>
+      <line x1="1.5" y1="6.5" x2="16.5" y2="6.5"/>
+      <line x1="6.5" y1="6.5" x2="6.5" y2="15.5"/>
+    </g>
+    <text x="64" y="34" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#c83e2b">01 / CRAFT</text>
+    <text x="64" y="49" class="mono" font-size="10.5" fill="#8a857b">Frontend &amp; Interactive</text>
 
-    <rect x="104" y="0" width="76" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="142" y="18" text-anchor="middle" class="mono" font-size="12" fill="#18181b">Node.js</text>
+    <text x="20" y="84" class="display" font-size="16.5" font-weight="700" letter-spacing="-0.02em" fill="#1a1917">Web Apps &amp; Interactive UI</text>
 
-    <rect x="188" y="0" width="56" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="216" y="18" text-anchor="middle" class="mono" font-size="12" fill="#18181b">HTML</text>
+    <text x="20" y="109" class="sans" font-size="12.5" fill="#5d5952">Responsive websites, full-stack web</text>
+    <text x="20" y="127" class="sans" font-size="12.5" fill="#5d5952">apps, cross-platform mobile UI, and</text>
+    <text x="20" y="145" class="sans" font-size="12.5" fill="#5d5952">browser games built to feel fast.</text>
 
-    <rect x="0" y="38" width="80" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="40" y="56" text-anchor="middle" class="mono" font-size="12" fill="#18181b">Express</text>
+    <g transform="translate(20, 168)">
+      <rect x="0" y="0" width="76" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="38" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Web Apps</text>
 
-    <rect x="88" y="38" width="60" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="118" y="56" text-anchor="middle" class="mono" font-size="12" fill="#18181b">CSS3</text>
+      <rect x="83" y="0" width="102" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="134" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Browser Games</text>
 
-    <rect x="156" y="38" width="88" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="200" y="56" text-anchor="middle" class="mono" font-size="12" fill="#18181b">REST APIs</text>
-
-    <rect x="0" y="76" width="54" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="27" y="94" text-anchor="middle" class="mono" font-size="12" fill="#18181b">Git</text>
-
-    <rect x="62" y="76" width="94" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="109" y="94" text-anchor="middle" class="mono" font-size="12" fill="#18181b">SMTP/IMAP</text>
-
-    <rect x="164" y="76" width="80" height="28" rx="7" fill="#f4f4f1" stroke="#e4e4e0"/>
-    <text x="204" y="94" text-anchor="middle" class="mono" font-size="12" fill="#18181b">Linux</text>
+      <rect x="192" y="0" width="60" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="222" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Mobile</text>
+    </g>
   </g>
 
-  <!-- Tile 2: Currently Building -->
-  <rect x="305" y="1" width="290" height="194" rx="14" fill="#ffffff" stroke="#e4e4e0" stroke-width="1.2"/>
-  <text x="326" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717a">CURRENTLY BUILDING</text>
-  <rect x="326" y="50" width="90" height="22" rx="11" fill="#eff6ff" stroke="#bfdbfe"/>
-  <text x="371" y="65" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#2563eb">MyOwnMail</text>
-  <text x="326" y="96" class="sans" font-size="14" font-weight="600" fill="#18181b">Self-hosted Webmail Client</text>
-  <text x="326" y="118" class="sans" font-size="12.5" fill="#52525b">Alias-aware replies, dark mode,</text>
-  <text x="326" y="137" class="sans" font-size="12.5" fill="#52525b">visual HTML editing &amp; CSV bulk</text>
-  <text x="326" y="156" class="sans" font-size="12.5" fill="#52525b">mail merge with per-user assets.</text>
+  <!-- Card 02: Backends, APIs & Databases -->
+  <g>
+    <rect x="305" y="1" width="290" height="212" rx="16" fill="#f4efe4" stroke="#d8d0c1" stroke-width="1.2"/>
+    <rect x="325" y="20" width="34" height="34" rx="9" fill="#f4dfd9" stroke="#dfa397" stroke-width="1"/>
+    <!-- Server/Database Icon -->
+    <g transform="translate(333, 28)" stroke="#c83e2b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <ellipse cx="9" cy="4.2" rx="6.5" ry="2.5"/>
+      <path d="M 2.5 4.2 V 13.8 C 2.5 15.2 5.4 16.3 9 16.3 C 12.6 16.3 15.5 15.2 15.5 13.8 V 4.2"/>
+      <path d="M 2.5 9 C 2.5 10.4 5.4 11.5 9 11.5 C 12.6 11.5 15.5 10.4 15.5 9"/>
+    </g>
+    <text x="369" y="34" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#c83e2b">02 / SYSTEMS</text>
+    <text x="369" y="49" class="mono" font-size="10.5" fill="#8a857b">Servers &amp; Data</text>
 
-  <!-- Tile 3: Design & Engineering Principles -->
-  <rect x="611" y="1" width="288" height="194" rx="14" fill="#ffffff" stroke="#e4e4e0" stroke-width="1.2"/>
-  <text x="632" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717a">HOW I BUILD</text>
-  <g transform="translate(632, 56)">
-    <circle cx="5" cy="6" r="3" fill="#2563eb"/>
-    <text x="18" y="10" class="sans" font-size="13" font-weight="500" fill="#18181b">Zero-bloat, fast web interfaces</text>
+    <text x="325" y="84" class="display" font-size="16.5" font-weight="700" letter-spacing="-0.02em" fill="#1a1917">Backends, APIs &amp; Databases</text>
 
-    <circle cx="5" cy="40" r="3" fill="#2563eb"/>
-    <text x="18" y="44" class="sans" font-size="13" font-weight="500" fill="#18181b">Self-hosted &amp; privacy-first tools</text>
+    <text x="325" y="109" class="sans" font-size="12.5" fill="#5d5952">Reliable Node.js servers, clean REST</text>
+    <text x="325" y="127" class="sans" font-size="12.5" fill="#5d5952">APIs, real-time sockets, and structured</text>
+    <text x="325" y="145" class="sans" font-size="12.5" fill="#5d5952">SQL &amp; NoSQL schemas built to scale.</text>
 
-    <circle cx="5" cy="74" r="3" fill="#2563eb"/>
-    <text x="18" y="78" class="sans" font-size="13" font-weight="500" fill="#18181b">Clean architecture over hype</text>
+    <g transform="translate(325, 168)">
+      <rect x="0" y="0" width="78" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="39" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">REST APIs</text>
 
-    <circle cx="5" cy="108" r="3" fill="#2563eb"/>
-    <text x="18" y="112" class="sans" font-size="13" font-weight="500" fill="#18181b">Practical automation workflows</text>
+      <rect x="85" y="0" width="80" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="125" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Real-time</text>
+
+      <rect x="172" y="0" width="80" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="212" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">SMTP/IMAP</text>
+    </g>
+  </g>
+
+  <!-- Card 03: Automation & Deployment -->
+  <g>
+    <rect x="611" y="1" width="288" height="212" rx="16" fill="#f4efe4" stroke="#d8d0c1" stroke-width="1.2"/>
+    <rect x="630" y="20" width="34" height="34" rx="9" fill="#f4dfd9" stroke="#dfa397" stroke-width="1"/>
+    <!-- Terminal/Automation Icon -->
+    <g transform="translate(638, 28)" stroke="#c83e2b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="2.5 5 7 9.2 2.5 13.5"/>
+      <line x1="9.5" y1="13.5" x2="15.5" y2="13.5"/>
+    </g>
+    <text x="674" y="34" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#c83e2b">03 / INFRA</text>
+    <text x="674" y="49" class="mono" font-size="10.5" fill="#8a857b">Pipelines &amp; Hosting</text>
+
+    <text x="630" y="84" class="display" font-size="16.5" font-weight="700" letter-spacing="-0.02em" fill="#1a1917">Automation &amp; Deployment</text>
+
+    <text x="630" y="109" class="sans" font-size="12.5" fill="#5d5952">Custom tooling, automated explainer</text>
+    <text x="630" y="127" class="sans" font-size="12.5" fill="#5d5952">video pipelines, and self-hosted apps</text>
+    <text x="630" y="145" class="sans" font-size="12.5" fill="#5d5952">shipped in Docker on Linux servers.</text>
+
+    <g transform="translate(630, 168)">
+      <rect x="0" y="0" width="72" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="36" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Pipelines</text>
+
+      <rect x="79" y="0" width="84" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="121" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Self-Hosted</text>
+
+      <rect x="170" y="0" width="80" height="24" rx="6" fill="#f1eadc" stroke="#dcd4c5"/>
+      <text x="210" y="15.5" text-anchor="middle" class="mono" font-size="10.2" fill="#5d5952">Linux Edge</text>
+    </g>
   </g>
 </svg>
